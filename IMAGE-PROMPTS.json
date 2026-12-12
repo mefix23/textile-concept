@@ -1,0 +1,66 @@
+{
+  "hero": "Use case: photorealistic-natural. Asset type: premium textile website hero photograph, landscape 3:2. Primary request: a monumental flowing sheet of real olive green linen suspended in the air with deeply sculptural curving folds. Fabric fills almost entire composition, dark moss green and warm olive. Camera close to fabric at dramatic diagonal, one sweeping fold crossing from bottom left to upper right, small pale warm stone background visible upper right. Soft directional museum studio light from right creates sophisticated chiaroscuro and natural shadows, highly detailed authentic thread weave, tactile matte cloth, cinematic luxury editorial photograph, subtle film grain. Restrained European textile art direction. No props, no people, no text, no typography, no watermark. This is a material photograph, not a website mockup.",
+  "pillow": "Use case: product-mockup. Asset type: isolated textile product for website interactive color display. One large elegantly rumpled ivory cotton-linen square decorative cushion, thick with naturally soft corners, photographed in front three-quarter view with tiny slight rotation. Extremely tactile finely woven off-white warm fabric, natural irregular fold creases and sewn edge piping. Soft directional lighting, realistic shadows ON THE CUSHION ITSELF but no ground shadow and no ground plane. Entire cushion visible centered with generous transparent padding around it. True transparent background alpha cutout, absolutely no background, no text, no props, no logos.",
+  "photographs": [
+    [
+      "bed",
+      "Landscape 3:2 editorial photograph of a serene European bedroom. Very low solid walnut platform bed, elegantly rumpled warm ivory linen sheets and two oversized pillows, warm beige limewash walls, tall sheer curtain at left, morning sunlight and soft graphic shadows. Bed dominates lower frame. An olive wool throw draped across foot. Sculptural warm timber side table. Quiet luxury interior magazine, real grain and fabric texture, tasteful restraint."
+    ],
+    [
+      "towels",
+      "Portrait 4:5 premium textile still life. Three thick plush ivory terry towels stacked on a rough pale travertine block, one sage towel unfolds down its front to the floor. Pale warm plaster background, sharp sun on left, directional sculptural shadows to right. Editorial photograph, exquisite realistic loop texture. Minimal expensive European linen campaign."
+    ],
+    [
+      "robe",
+      "Portrait 4:5 editorial photograph of a natural unbleached linen bathrobe casually hanging on a slim dark oak wall hook in a warm stone bathroom. One towel on wooden stool below. Close framing, authentic folds and tactile woven material, quiet warm daylight from left, sand stone and warm greige, sophisticated minimal composition."
+    ],
+    [
+      "dining",
+      "Landscape 3:2 cinematic editorial photograph of a long oak dining table set for four, warm ivory linen tablecloth and olive linen napkins, three understated ceramic bowls, a slim branch in ceramic vase. Rustic yet high-end modernist room with deep warm plaster walls, late afternoon side sunlight, generous negative space upper half, true textile detail."
+    ],
+    [
+      "bathroom",
+      "Landscape 3:2 architectural editorial photograph of a quiet luxury spa bathroom in warm travertine and olive plaster, freestanding pale stone bath to right, ivory plush towels folded on wooden stool prominently in left foreground, folded robe, a tall narrow window casting soft morning sunlight. Natural textile, sculptural minimalism, premium interior magazine."
+    ]
+  ],
+  "materials": [
+    [
+      "cotton",
+      "Extreme macro photo of natural ivory cotton cloth, fine dense plain weave with visible real soft cotton fibers, gently rounded diagonal fold, soft grazing side light. Warm ivory monochrome. Frame entirely full of material, no objects."
+    ],
+    [
+      "linen",
+      "Extreme macro photograph of oatmeal flax linen, large beautifully irregular slub yarn weave highly detailed, gently folded diagonally, sun grazing surface from upper left, warm sandy beige and natural flax, frame full of fabric."
+    ],
+    [
+      "satin",
+      "Extreme macro photograph of champagne silk-like cotton sateen cloth, finely woven luminous satin with broad liquid soft draped folds, pale pearlescent warm gold, luminous controlled studio light, frame full of fabric, tangible silky surface."
+    ],
+    [
+      "terry",
+      "Extreme macro photograph of moss olive terry towel cloth, dense tiny curled cotton loops, tactile real rough fluffy fibers, shallow fold diagonal, macro focus across surface, soft side light, frame entirely full of material."
+    ]
+  ],
+  "process": [
+    [
+      "fiber",
+      "Close-up editorial still life of raw cotton stems, fluffy loose natural cotton fiber on a rough pale oak work table, neutral linen background, honest tactile detail, warm side light. Landscape 3:2, premium textile artbook photograph."
+    ],
+    [
+      "weaving",
+      "Very close cinematic macro photograph of wooden textile loom, taut natural ivory warp threads and a wooden shuttle weaving sage weft thread, side view with diagonal threads, soft directional daylight, wood and raw linen, no people visible, landscape 3:2, elevated craft documentary."
+    ],
+    [
+      "dye",
+      "Cinematic closeup photograph of olive cotton fabric being lifted in loose folds out of a wide dark metal textile dye vat, olive pigment water, workshop naturally lit from side, no people visible, muted deep forest green and warm greige, macro textile artbook, landscape 3:2."
+    ],
+    [
+      "sewing",
+      "Cinematic editorial closeup photograph of an antique industrial sewing machine needle and presser foot neatly stitching warm natural linen cloth, strong side daylight on woven linen and brushed steel, beautifully shallow depth of field, no people visible, textile craft magazine, landscape 3:2."
+    ],
+    [
+      "hotel",
+      "Landscape 3:2 wide architectural editorial photograph of a premium intimate hotel suite, enormous bed with white cotton bedding, olive and oatmeal cushions, walnut headboard wall, natural stone, floor-length linen curtains, sculptural bedside lamp, a low lounge chair, morning light. Sophisticated understated modern European hotel, textile is main subject."
+    ]
+  ]
+}
